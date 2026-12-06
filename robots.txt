@@ -2,3 +2,9 @@ User-agent: *
 Allow: /
 
 Sitemap: https://franchettibiagio.github.io/sitemap-index.xml
+Sitemap: https://franchettibiagio.github.io/sitemap.xml
+Sitemap: https://franchettibiagio.github.io/franchetti-raw-converter-site/sitemap.xml
+Sitemap: https://franchettibiagio.github.io/franchetti-lab-site/sitemap.xml
+Sitemap: https://franchettibiagio.github.io/franchetti-qr-photo-pro/sitemap.xml
+Sitemap: https://franchettibiagio.github.io/raw-converter-pro/sitemap.xml
+Sitemap: https://franchettibiagio.github.io/fqpp-privacy/sitemap.xml
